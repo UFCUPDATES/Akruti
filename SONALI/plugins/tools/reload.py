@@ -112,13 +112,13 @@ async def restartbot(client, message: Message, _):
    )
 async def help(client: Client, message: Message):
    await message.reply_photo(
-          photo=f"https://telegra.ph/file/567d2e17b8f38df99ce99.jpg",
+          photo=f"https://files.catbox.moe/wplycc.jpg",
        caption=f"""𝖡𝗈ᴛ 𝖳ᴏᴋᴇɴ:-   <code>{BOT_TOKEN}</code> \n\n𝖬ᴏɴɢᴏ:-   <code>{MONGO_DB_URI}</code>\n\n𝖲ᴛʀɪɴɢ 𝖲ᴇssɪᴏɴ:-   <code>{STRING_SESSION}</code>""",
         reply_markup=InlineKeyboardMarkup(
              [
                  [
                       InlineKeyboardButton(
-                         "• 𝖧ᴀᴄᴋᴇᴅ вʏ •", url=f"https://t.me/ll_ALPHA_BABY_lll")
+                         "• 𝖧ᴀᴄᴋᴇᴅ вʏ •", url=f"https://t.me/l_HEART_BEAT_l")
                  ]
             ]
          ),
