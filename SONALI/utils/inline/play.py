@@ -69,7 +69,7 @@ def stream_markup_timer(_, chat_id, played, dur):
         ],
       [
             InlineKeyboardButton(
-                text="𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ 🥀", url="https://t.me/l_HEART_BEAT_l",
+                text="𝜬 𝜦 𝜥 𝜢 𝜤 🥀", url="https://t.me/proflirtgirll",
             ),
             InlineKeyboardButton(
                 text="𝖲ᴜᴘᴘᴏʀᴛ 🥀", url="https://t.me/addlist/cCl3R0Bn_eY4OWNl",
@@ -91,7 +91,7 @@ def stream_markup(_, chat_id):
          ],
         [
             InlineKeyboardButton(
-                text="𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ🥀", url="https://t.me/l_HEART_BEAT_l",
+                text="𝜬 𝜦 𝜥 𝜢 𝜤 🥀", url="https://t.me/proflirtgirll",
             ),
             InlineKeyboardButton(
                 text="𝖲𝗎𝗉𝗉𝗈𝗋𝗍🥀", url="https://t.me/addlist/cCl3R0Bn_eY4OWNl",
