@@ -86,7 +86,7 @@ START_IMG_URL = getenv(
     "START_IMG_URL", "https://files.catbox.moe/joz2ti.jpg"
 )
 PING_IMG_URL = getenv(
-    "PING_IMG_URL", "https://files.catbox.moe/wplycc.jpg"
+    "PING_IMG_URL", "https://files.catbox.moe/bqbxwy.jpg"
 )
 PLAYLIST_IMG_URL = "https://files.catbox.moe/wplycc.jpg"
 STATS_IMG_URL = "https://files.catbox.moe/wplycc.jpg"
