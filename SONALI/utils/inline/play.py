@@ -69,10 +69,10 @@ def stream_markup_timer(_, chat_id, played, dur):
         ],
       [
             InlineKeyboardButton(
-                text="𝜬 𝜦 𝜥 𝜢 𝜤 🥀", url="https://t.me/proflirtgirll",
+                text="𝕔𝐑𝐈ᙢ𝐈𝓝₳Ɫ 🥀", url="https://t.me/Criminalaaaa",
             ),
             InlineKeyboardButton(
-                text="𝖲ᴜᴘᴘᴏʀᴛ 🥀", url="https://t.me/addlist/cCl3R0Bn_eY4OWNl",
+                text="𝖲ᴜᴘᴘᴏʀᴛ 🥀", url="https://t.me/+nE510KYVmoBkZDg9",
             )
         ],
          [InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close")],
@@ -91,10 +91,10 @@ def stream_markup(_, chat_id):
          ],
         [
             InlineKeyboardButton(
-                text="𝜬 𝜦 𝜥 𝜢 𝜤 🥀", url="https://t.me/proflirtgirll",
+                text="𝕔𝐑𝐈ᙢ𝐈𝓝₳Ɫ 🥀", url="https://t.me/Criminalaaaa",
             ),
             InlineKeyboardButton(
-                text="𝖲𝗎𝗉𝗉𝗈𝗋𝗍🥀", url="https://t.me/addlist/cCl3R0Bn_eY4OWNl",
+                text="𝖲𝗎𝗉𝗉𝗈𝗋𝗍🥀", url="https://t.me/+nE510KYVmoBkZDg9",
             )
         ],
         [InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close")],
