@@ -69,10 +69,10 @@ def stream_markup_timer(_, chat_id, played, dur):
         ],
       [
             InlineKeyboardButton(
-                text="𝕔𝐑𝐈ᙢ𝐈𝓝₳Ɫ 🥀", url="https://t.me/Criminalaaaa",
+                text="𝗬𝗧-𝗔𝗣𝗜", url="https://t.me/TamannaMusic_Bot?start=_tgr_y3M6oCw3NDdl",
             ),
             InlineKeyboardButton(
-                text="𝖲ᴜᴘᴘᴏʀᴛ 🥀", url="https://t.me/+nE510KYVmoBkZDg9",
+                text="𝗦𝗨𝗣𝗣𝗢𝗥𝗧", url="https://t.me/UFC_UPDATES",
             )
         ],
          [InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close")],
@@ -91,10 +91,10 @@ def stream_markup(_, chat_id):
          ],
         [
             InlineKeyboardButton(
-                text="𝕔𝐑𝐈ᙢ𝐈𝓝₳Ɫ 🥀", url="https://t.me/Criminalaaaa",
+                text="𝗬𝗧-𝗔𝗣𝗜", url="https://t.me/TamannaMusic_Bot?start=_tgr_y3M6oCw3NDdl",
             ),
             InlineKeyboardButton(
-                text="𝖲𝗎𝗉𝗉𝗈𝗋𝗍🥀", url="https://t.me/+nE510KYVmoBkZDg9",
+                text="𝗦𝗨𝗣𝗣𝗢𝗥𝗧", url="https://t.me/UFC_UPDATES",
             )
         ],
         [InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close")],
