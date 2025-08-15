@@ -83,10 +83,10 @@ confirmer = {}
 
 
 START_IMG_URL = getenv(
-    "START_IMG_URL", "https://files.catbox.moe/5eqqkz.jpg"
+    "START_IMG_URL", "https://files.catbox.moe/uwmkzh.jpg"
 )
 PING_IMG_URL = getenv(
-    "PING_IMG_URL", "https://files.catbox.moe/5eqqkz.jpg"
+    "PING_IMG_URL", "https://files.catbox.moe/uwmkzh.jpg"
 )
 PLAYLIST_IMG_URL = "https://files.catbox.moe/wplycc.jpg"
 STATS_IMG_URL = "https://files.catbox.moe/wplycc.jpg"
