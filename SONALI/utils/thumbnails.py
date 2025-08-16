@@ -128,7 +128,7 @@ async def get_thumb(videoid: str) -> str:
         logging.error(f"Thumbnail error: {e}")
 
     try:
-        title_font = ImageFont.truetype("AnonMusic/assets/thumb/font2.ttf", 30)
+        title_font = ImageFont.truetype("SONALI/assets/font2.ttf", 30)
         meta_font = ImageFont.truetype("SONALI/assets/font.ttf", 22)
         draw = ImageDraw.Draw(bg)
 
@@ -138,7 +138,7 @@ async def get_thumb(videoid: str) -> str:
         draw.text((META_X, META_Y), f"YouTube | {views}           Player : @{app.username}", fill="#FF0000", font=meta_font)
 
         if is_live:
-            live_font = ImageFont.truetype("AnonMusic/assets/thumb/font2.ttf", 22)
+            live_font = ImageFont.truetype("SONALI/assets/font2.ttf", 22)
             draw.ellipse((META_X + 200, META_Y - 5, META_X + 225, META_Y + 20), fill=(255, 0, 0, 255))
             draw.text((META_X + 230, META_Y), "LIVE", fill="red", font=live_font)
     except Exception as e:
