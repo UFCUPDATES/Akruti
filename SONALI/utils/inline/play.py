@@ -157,4 +157,46 @@ def slider_markup(_, videoid, user_id, query, query_type, channel, fplay):
         ],
     ]
     return buttons
+
+
+
+
+
+import sys
+import platform
+from time import time
+from datetime import datetime
+import pyrogram
+from pyrogram import filters
+from pyrogram.types import CallbackQuery
+from AnonMusic import app  # apke bot ka app import
+
+# Pyrogram version
+pver = pyrogram.__version__
+
+# Bot start time (uptime ke liye)
+BOT_START_TIME = datetime.now()
+
+def get_uptime():
+    uptime = datetime.now() - BOT_START_TIME
+    hours, remainder = divmod(int(uptime.total_seconds()), 3600)
+    minutes, seconds = divmod(remainder, 60)
+    return f"{hours}h {minutes}m {seconds}s"
+
+
+@app.on_callback_query(filters.regex("oapi"))
+async def show_bot_info(c: app, q: CallbackQuery):
+    start = time()
+    m = await c.send_message(q.message.chat.id, "⚡ Pinging...")
+    delta_ping = (time() - start) * 1000
+    await m.delete()
+
+    txt = f"""
+🏓 Pɪɴɢ: {delta_ping:.2f} ms
+🐍 Pʏᴛʜᴏɴ Vᴇʀsɪᴏɴ: {platform.python_version()}
+🔥 Pʏʀᴏɢʀᴀᴍ Vᴇʀsɪᴏɴ: {pver}
+⏳ Uᴘᴛɪᴍᴇ: {get_uptime()}
+    """
+
+    await q.answer(txt.strip(), show_alert=True)
        
