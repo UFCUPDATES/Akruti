@@ -169,7 +169,7 @@ from datetime import datetime
 import pyrogram
 from pyrogram import filters
 from pyrogram.types import CallbackQuery
-from AnonMusic import app  # apke bot ka app import
+from SONALI import app  # apke bot ka app import
 
 # Pyrogram version
 pver = pyrogram.__version__
