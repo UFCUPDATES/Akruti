@@ -129,7 +129,7 @@ async def get_thumb(videoid: str) -> str:
 
     try:
         title_font = ImageFont.truetype("AnonMusic/assets/thumb/font2.ttf", 30)
-        meta_font = ImageFont.truetype("AnonMusic/assets/thumb/font.ttf", 22)
+        meta_font = ImageFont.truetype("SONALI/assets/font.ttf", 22)
         draw = ImageDraw.Draw(bg)
 
         title_text = trim_to_width(title, title_font, MAX_TITLE_WIDTH)
@@ -159,7 +159,7 @@ async def get_thumb(videoid: str) -> str:
 
     # Icons
     try:
-        icons_path = "AnonMusic/assets/thumb/play_icons.png"
+        icons_path = "SONALI/assets/play_icons.png"
         if os.path.isfile(icons_path):
             icons = Image.open(icons_path).resize((ICONS_W, ICONS_H)).convert("RGBA")
         else:
