@@ -178,19 +178,7 @@ async def without_Admin_rights(client, CallbackQuery, _):
         return
 
 
-@app.on_callback_query(filters.regex("oapi"))
-async def show_bot_info(c: app, q: CallbackQuery):
-    start = time()
-    x = await c.send_message(q.message.chat.id, "Pinging..")
-    delta_ping = time() - start
-    await x.delete()
-    txt = f"""
-    🏓 Pɪɴɢ: {delta_ping * 1000:.3f} ms   
-    🐍 Pʏᴛʜᴏɴ Vᴇʀsɪᴏɴ: 3.10.4
-    🔥 Pʏʀᴏɢʀᴀᴍ Vᴇʀsɪᴏɴ: {pver}
-    """
-    await q.answer(txt, show_alert=True)
-    return
+
 
 
 @app.on_callback_query(filters.regex("FERRARIUDTI") & ~BANNED_USERS)
@@ -404,4 +392,5 @@ async def vote_change(client, CallbackQuery, _):
         )
     except MessageNotModified:
         return
+
 
