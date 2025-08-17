@@ -187,15 +187,23 @@ def get_uptime():
 @app.on_callback_query(filters.regex("oapi"))
 async def show_bot_info(c: app, q: CallbackQuery):
     start = time()
-    m = await c.send_message(q.message.chat.id, "⚡ Pinging...")
+    m = await c.send_message(q.message.chat.id, "🧾ᴀᴘɪ sᴛᴀᴛᴜs........")
     delta_ping = (time() - start) * 1000
     await m.delete()
 
     txt = f"""
-🏓 Pɪɴɢ: {delta_ping:.2f} ms
-🐍 Pʏᴛʜᴏɴ Vᴇʀsɪᴏɴ: {platform.python_version()}
-🔥 Pʏʀᴏɢʀᴀᴍ Vᴇʀsɪᴏɴ: {pver}
-⏳ Uᴘᴛɪᴍᴇ: {get_uptime()}
+🧾ᴀᴘɪ sᴛᴀᴛᴜs
+
+
+ᴅᴀᴛᴀʙᴀsᴇ  : ᴏɴʟɪɴᴇ
+ʀɪsʜᴜ ᴀᴘɪ   : ʀᴇsᴘᴏɴsɪᴠᴇ
+ʙᴏᴛ sᴇʀᴠᴇʀ : ʀᴜɴɴɪɴɢ sᴍᴏᴏᴛʜʟʏ
+ʀᴇsᴘᴏɴᴄᴇ  : sᴜᴘᴇʀғᴀsᴛ 
+ᴀᴘɪ ᴘɪɴɢ     : {delta_ping:.2f} ms
+ᴠᴇʀsɪᴏɴ     :  ʙᴇᴛᴀ ᴠ2:5.7
+ᴜᴘᴛɪᴍᴇ      : {get_uptime()}
+
+     ᴇᴠᴇʀʏᴛʜɪɴɢ ʟᴏᴏᴋs ɢᴏᴏᴅ !
     """
 
     await q.answer(txt.strip(), show_alert=True)
