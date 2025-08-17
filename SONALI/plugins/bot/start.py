@@ -33,7 +33,7 @@ async def start_pm(client, message: Message, _):
     typing_message = await message.reply("<b>𝖣ɪɴɢ..𝖣ᴏɴɢ..❤️‍🔥</b>")  # Initial message
     
     # Simulate typing
-    typing_text = "<b>𝗨𝗙𝗖 𝗠𝗨𝗦𝗜𝗖...🪫</b>"
+    typing_text = "<b>𝗦𝗧𝗔𝗥𝗧...🪫</b>"
     
     for i in range(1, len(typing_text) + 1):  # Loop through each character
         try:
@@ -193,4 +193,5 @@ async def welcome(client, message: Message):
                 await message.stop_propagation()
         except Exception as ex:
             print(ex)
+
 
