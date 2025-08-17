@@ -191,20 +191,16 @@ async def show_bot_info(c: app, q: CallbackQuery):
     delta_ping = (time() - start) * 1000
     await m.delete()
 
-    txt = f"""
+    # Short popup text (under 200 chars)
+    short_txt = f"""
 🧾ᴀᴘɪ sᴛᴀᴛᴜs
 
+ᴅʙ : ᴏɴʟɪɴᴇ
+ʀɪsʜᴜ ᴀᴘɪ : ʀᴇsᴘᴏɴsɪᴠᴇ
+ᴀᴘɪ ᴘɪɴɢ : {delta_ping:.2f} ms
+ᴀᴘɪ ᴜᴘᴛɪᴍᴇ : {get_uptime()}
 
-ᴅᴀᴛᴀʙᴀsᴇ  : ᴏɴʟɪɴᴇ
-ʀɪsʜᴜ ᴀᴘɪ   : ʀᴇsᴘᴏɴsɪᴠᴇ
-ʙᴏᴛ sᴇʀᴠᴇʀ : ʀᴜɴɴɪɴɢ sᴍᴏᴏᴛʜʟʏ
-ʀᴇsᴘᴏɴᴄᴇ  : sᴜᴘᴇʀғᴀsᴛ 
-ᴀᴘɪ ᴘɪɴɢ     : {delta_ping:.2f} ms
-ᴠᴇʀsɪᴏɴ     :  ʙᴇᴛᴀ ᴠ2:5.7
-ᴜᴘᴛɪᴍᴇ      : {get_uptime()}
+✅ ᴇᴠᴇʀʏᴛʜɪɴɢ ғɪɴᴇ
+"""
 
-     ᴇᴠᴇʀʏᴛʜɪɴɢ ʟᴏᴏᴋs ɢᴏᴏᴅ !
-    """
-
-    await q.answer(txt.strip(), show_alert=True)
-       
+    await q.answer(short_txt.strip(), show_alert=True)
