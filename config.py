@@ -44,8 +44,8 @@ YTPROXY_URL = getenv("YTPROXY_URL", 'https://tgapi.xbitcode.com') ##
 YT_API_KEY = getenv("YT_API_KEY" , 'xbit_ZYRPJFLEU1HHSHN6K8RPWU') 
 COOKIES_URL=getenv("COOKIES_URL" , "https://gist.githubusercontent.com/sparrow9616/f29fc6588086a3c72d92dd9c03773350/raw/4229f3f4aab4a6693fc0794d136d30f54d67ae85/gistfile1.txt")
 
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/+g76hWjTZp35lYjM1")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/+g76hWjTZp35lYjM1")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/mahadev_j")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/mahadev_j")
 
 # Set this to True if you want the assistant to automatically leave chats after an interval
 AUTO_LEAVING_ASSISTANT = bool(getenv("AUTO_LEAVING_ASSISTANT", False))
